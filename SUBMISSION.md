@@ -23,20 +23,17 @@ DocsEditor: a focused document editor with rich-text editing, file upload, and s
 - [Architecture note](docs/ARCHITECTURE.md): data model, access rules, API, editor, limits.
 - [AI workflow note](docs/AI_WORKFLOW.md): tools, speed-ups, changes, verification.
 
-## Screenshots
+## Screenshots and walkthrough
 
-All screenshots are from the production build running locally (`npm run build && npm run start`).
+These files are delivered in the submission folder (not stored in this repository):
 
-1. [Landing](screenshots/01-landing.png)
-2. [Dashboard](screenshots/02-dashboard.png)
-3. [Editor with toolbar and autosave](screenshots/03-editor.png)
-4. [Sharing panel: link access and invited user](screenshots/04-sharing.png)
+- `screenshots/01-landing.png`
+- `screenshots/02-dashboard.png`
+- `screenshots/03-editor.png`
+- `screenshots/04-sharing.png`
+- `screenshots/walkthrough.webm` (17 s slideshow of the four screenshots with captions, no audio)
 
-## Walkthrough
-
-[screenshots/walkthrough.webm](screenshots/walkthrough.webm) (17 s, WebM, no audio).
-
-This is a slideshow of the four screenshots above with captions. It is not a live screen recording: the cloud browser could not record video from this session, so the walkthrough was built from real screenshots of the running app.
+All screenshots are from the production build running locally (`npm run build && npm run start`). The walkthrough is a slideshow built from real screenshots of the running app, not a live screen recording.
 
 ## Deploying
 
