@@ -23,10 +23,20 @@ DocsEditor: a focused document editor with rich-text editing, file upload, and s
 - [Architecture note](docs/ARCHITECTURE.md): data model, access rules, API, editor, limits.
 - [AI workflow note](docs/AI_WORKFLOW.md): tools, speed-ups, changes, verification.
 
-## Walkthrough and screenshots
+## Screenshots
 
-- Walkthrough video: TODO
-- Screenshots: TODO
+All screenshots are from the production build running locally (`npm run build && npm run start`).
+
+1. [Landing](screenshots/01-landing.png)
+2. [Dashboard](screenshots/02-dashboard.png)
+3. [Editor with toolbar and autosave](screenshots/03-editor.png)
+4. [Sharing panel: link access and invited user](screenshots/04-sharing.png)
+
+## Walkthrough
+
+[screenshots/walkthrough.webm](screenshots/walkthrough.webm) (17 s, WebM, no audio).
+
+This is a slideshow of the four screenshots above with captions. It is not a live screen recording: the cloud browser could not record video from this session, so the walkthrough was built from real screenshots of the running app.
 
 ## Deploying
 
@@ -34,6 +44,10 @@ DocsEditor: a focused document editor with rich-text editing, file upload, and s
 2. Set `DATABASE_URL` (PostgreSQL) and `AUTH_SECRET` (long random string) in production env vars.
 3. Deploy. The build runs `prisma generate && next build`.
 4. Run `npx prisma migrate deploy` once against the production database.
+
+Note: a Vercel project named `docseditor` (team SLOP) exists with those two env vars set, but its Git deployments failed with `git_info_fail`: Vercel could not read the Git information for the repository. Use a fresh project or fix the GitHub access for that team.
+
+The development database is a Prisma Postgres instance that expires on 2026-12-23 unless claimed. Claim link: https://create-db.prisma.io/claim?projectID=proj_ct2evcn6qd1wxk31fzz1z2yz. For a live deployment, claim it or use a different Postgres database and run the migration.
 
 ## AI usage summary
 
